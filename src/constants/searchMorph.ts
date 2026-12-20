@@ -1,0 +1,22 @@
+import { verticalScale } from "@/constants/scaling";
+
+export const PANEL_KEY = "search-panel";
+export const H_PADDING = verticalScale(20);
+export const BAR_HEIGHT = verticalScale(52);
+export const BAR_RADIUS = BAR_HEIGHT / 2;
+export const PANEL_RADIUS = verticalScale(36);
+export const SEARCH_ICON_SIZE = verticalScale(21);
+export const PLACEHOLDER = "Search nft or artist name...";
+export const ICON_COLOR = "#B3B3B8";
+export const PLACEHOLDER_COLOR = "#9A9A9F";
+export const TEXT_COLOR = "#111111";
+export const CARD_BACKGROUND = "#ffffff70";
+export const SCRIM_DIM = "rgba(0, 0, 0, 0.35)";
+export const SCRIM_BLUR_INTENSITY = 24;
+export const BAR_SHADOW_OFFSET_Y = verticalScale(4);
+export const BAR_SHADOW_BLUR = verticalScale(12);
+export const BAR_SHADOW_OPACITY = 0.08;
+export const CARD_SHADOW_OFFSET_Y = verticalScale(10);
+export const CARD_SHADOW_BLUR = verticalScale(28);
+export const CARD_SHADOW_OPACITY = 0.18;
+export const SHADOW_HANDOFF = 0.35;
