@@ -2,7 +2,8 @@
 
 A search bar for Expo that expands from a pill into a rounded search panel — on focus or by pulling down at the top of the scroll view — driven by one Reanimated progress value.
 
-<video/gif demo>
+<img width="1080" height="608" alt="km_20261221_1440p_60f_20261221_153005-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/011bf926-771f-45d5-8c04-88a081188646" />
+
 
 ## Features
 
